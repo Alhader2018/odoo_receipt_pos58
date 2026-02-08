@@ -1,0 +1,1 @@
+C:\Program Files\Odoo 18.0.20250128\server\odoo\addons\point_of_sale\static\src\app\screens\receipt_screen
